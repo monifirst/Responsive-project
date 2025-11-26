@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+    <header class="bg-blue-600 p-6 shadow-md">
+        <div class="container mx-auto">
+            <h1 class="text-white text-3xl font-bold">My Responsive Webpage</h1>
+        </div>
+    </header>
+    <main class="container mx-auto p-4 md:p-8 flex-grow">
+        <div class="flex flex-col md:flex-row gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-lg flex-1">
+                <img src="via.placeholder.com" alt="Placeholder Image 1" class="w-full h-auto rounded-md mb-4">
+                <h2 class="text-xl font-semibold mb-2">Card Title 1</h2>
+                <p class="text-gray-600">This is the content for the first card. It demonstrates a responsive layout using Tailwind CSS utility classes.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg flex-1">
+                <img src="via.placeholder.com" alt="Placeholder Image 2" class="w-full h-auto rounded-md mb-4">
+                <h2 class="text-xl font-semibold mb-2">Card Title 2</h2>
+                <p class="text-gray-600">The layout adjusts automatically based on screen size, stacking vertically on smaller screens and horizontally on larger ones.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg flex-1">
+                <img src="via.placeholder.com" alt="Placeholder Image 3" class="w-full h-auto rounded-md mb-4">
+                <h2 class="text-xl font-semibold mb-2">Card Title 3</h2>
+                <p class="text-gray-600">Flexbox utilities make it easy to create complex and responsive components with minimal effort.</p>
+            </div>
+
+        </div>
+    </main>
+    <footer class="bg-gray-800 p-4 mt-auto">
+        <div class="container mx-auto text-center text-gray-400">
+            &copy; 2025 My Responsive Webpage
+        </div>
+    </footer>
+
+</body>
+</html>
